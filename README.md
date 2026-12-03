@@ -31,20 +31,6 @@ Requires **Android 4.0 (API 14)** or newer. Written in Java.
 - Hatsune Miku in the bottom-right corner (hidden during the color test)
 - App icon with Miku and a semi-transparent classic-style phone
 
-## Building the APK
-
-### GitHub Actions
-1. Upload the project to your repository, including the hidden `.github` folder.
-2. Open **Actions**, select the **Zbuduj APK** (Build APK) workflow and click **Run workflow**.
-3. Download the `DeviceInfo-apk` artifact and unzip it.
-4. Install the APK on your phone (allow installation from unknown sources).
-
-### Android Studio
-1. Open the project folder with **File > Open**.
-2. Wait for the Gradle sync to finish.
-3. Select **Build > Build APK(s)**. Output: `app/build/outputs/apk/debug/app-debug.apk`
-
-These steps produce a debug build.
 
 ## Limitations
 
