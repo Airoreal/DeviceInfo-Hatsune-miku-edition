@@ -3,7 +3,6 @@
 An Android app that shows detailed information about your phone and lets you test its hardware.
 Requires **Android 4.0 (API 14)** or newer. Written in Java.
 
-> **Status:** version 1.1. Not compiled or tested by the author of the code generator; please report bugs.
 
 ## Features
 
